@@ -57,7 +57,12 @@
       }
     }
     @media (prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto !important; transition:none !important; } }
-  </style>
+  
+    @media (min-width:601px) {
+      .landing-promise { font-size:clamp(22px,2.1vw,34px); line-height:1.06; letter-spacing:-.05em; }
+      .landing-disclaimer { top:calc(44% + clamp(108px,9vw,136px) + 12px); }
+    }
+</style>
 <link rel="stylesheet" href="/assets/site-header.css?v=20261122-shared-base"><link rel="stylesheet" href="/assets/blog.css?v=20261121-test"><link rel="canonical" href="https://shorelinebureau.com/ru/">
 <link rel="alternate" hreflang="en" href="https://shorelinebureau.com/">
 <link rel="alternate" hreflang="de" href="https://shorelinebureau.com/de/">
