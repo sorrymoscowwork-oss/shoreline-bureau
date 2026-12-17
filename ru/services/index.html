@@ -63,6 +63,19 @@ h1{max-width:1000px;margin:0;font-size:clamp(46px,8vw,104px);font-weight:400;let
 .service-card li{font-size:14px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.services-contact{margin-top:56px;padding:clamp(26px,4vw,48px);background:var(--soft-blue);border:1px solid #cbdde4}
+.services-contact h2{margin:0 0 24px;font-size:clamp(24px,3vw,36px);font-weight:400;letter-spacing:-.045em;line-height:1.15}
+.services-contact-details{display:flex;flex-direction:column;align-items:flex-start;gap:11px}
+.services-contact-details a{color:var(--ink);font-size:15px;line-height:1.5;text-decoration:none}
+.services-contact-details a:hover{text-decoration:underline}
+.services-contact-details svg{display:inline-block;width:12px;height:12px;margin-right:5px;vertical-align:-1px;fill:currentColor}
+.services-contact-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}
+.services-contact-button{display:inline-flex;align-items:center;justify-content:center;min-width:142px;min-height:48px;padding:0 22px;border-radius:7px;color:#fff;text-decoration:none;font-size:14px;font-weight:600;transition:filter .2s}
+.services-contact-button:hover{filter:brightness(.92)}
+.services-contact-button--telegram{background:#229ED9}
+.services-contact-button--whatsapp{background:#25D366}
+@media(max-width:520px){.services-contact{margin-top:40px;padding:26px 22px}.services-contact-actions{flex-direction:column}.services-contact-button{width:100%;box-sizing:border-box}}
 </style>
 <link rel="canonical" href="https://shorelinebureau.com/ru/services/">
 <link rel="alternate" hreflang="en" href="https://shorelinebureau.com/services/">
@@ -224,6 +237,7 @@ h1{max-width:1000px;margin:0;font-size:clamp(46px,8vw,104px);font-weight:400;let
 </section>
 
 <p class="closing-note">Каждый проект адаптируется к целям, бюджету и требованиям клиента к недвижимости. Стоимость нашей работы согласовывается заранее. SHORELINE BUREAU работает независимо и исключительно в интересах покупателя.</p>
+<section class="services-contact" aria-label="Контакты SHORELINE BUREAU"><h2>Обсудим ваши планы по покупке недвижимости</h2><div class="services-contact-details"><a href="mailto:connect@shorelinebureau.com">connect@shorelinebureau.com</a><a href="mailto:hurghada@shorelinebureau.com">hurghada@shorelinebureau.com</a><a href="tel:+201117830467"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.56 3.57.56.55 0 1 .45 1 1V20c0 .55-.45 1-1 1C10.61 21 3 13.39 3 4c0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.24.19 2.45.56 3.57.11.36.02.76-.25 1.02l-2.19 2.2Z"/></svg>+20 1117830467</a></div><div class="services-contact-actions"><a class="services-contact-button services-contact-button--telegram" href="https://t.me/+201117830467" target="_blank" rel="noopener noreferrer">Telegram</a><a class="services-contact-button services-contact-button--whatsapp" href="https://wa.me/201117830467" target="_blank" rel="noopener noreferrer">WhatsApp</a></div></section>
 </main>
 </body>
 </html>
