@@ -26,6 +26,12 @@ body{margin:0;background:#fff;color:var(--ink);font-family:Helvetica,Arial,sans-
 .contact-cta:hover{background:#28647f;transform:translateY(-1px)}
 @media(max-width:650px){.contact-page{min-height:calc(100svh - 76px);padding:68px 24px 60px}.contact-grid{grid-template-columns:1fr;gap:38px;margin-top:72px}.contact-description{font-size:14px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.contact-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:28px}
+.contact-actions .contact-cta,.contact-actions .facebook-cta{margin-top:0;height:46px;padding:0 20px;box-sizing:border-box;vertical-align:middle}
+.contact-actions .facebook-cta{gap:9px}
+.contact-actions .contact-cta{line-height:1}
+.contact-actions .facebook-cta span{line-height:1}
 </style>
 <link rel="canonical" href="https://shorelinebureau.com/contacts/">
 <link rel="alternate" hreflang="en" href="https://shorelinebureau.com/contacts/">
@@ -53,7 +59,7 @@ body{margin:0;background:#fff;color:var(--ink);font-family:Helvetica,Arial,sans-
 <div class="contact-email-list"><div class="contact-email-item"><a class="contact-email" href="mailto:connect@shorelinebureau.com">connect@shorelinebureau.com</a><p class="contact-email-note">For enquiries about property services, purchases and consultations.</p></div><div class="contact-email-item"><a class="contact-email" href="mailto:hurghada@shorelinebureau.com">hurghada@shorelinebureau.com</a><p class="contact-email-note">For messages and enquiries addressed to company management.</p></div></div>
 <section class="contact-grid" aria-label="Contact information">
 <div><p class="contact-label">Location</p><p class="contact-location">Hurghada<br>Red Sea, Egypt</p></div>
-<div><p class="contact-label">Enquiries</p><p class="contact-description">For property-related enquiries and an initial conversation about your plans, get in touch through our free online consultation.</p><a class="contact-cta" href="/consultation/">Free online consultation</a><a class="facebook-cta" href="https://www.facebook.com/shorelinebureau/" target="_blank" rel="noopener noreferrer" aria-label="Visit SHORELINE BUREAU on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.413c0-3.025 1.792-4.698 4.533-4.698 1.312 0 2.686.236 2.686.236v2.97h-1.513c-1.49 0-1.953.931-1.953 1.887v2.265h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073Z"/></svg><span>Facebook</span></a></div>
+<div><p class="contact-label">Enquiries</p><p class="contact-description">For property-related enquiries and an initial conversation about your plans, get in touch through our free online consultation.</p><div class="contact-actions"><a class="contact-cta" href="/consultation/">Free online consultation</a><a class="facebook-cta" href="https://www.facebook.com/shorelinebureau/" target="_blank" rel="noopener noreferrer" aria-label="Visit SHORELINE BUREAU on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.413c0-3.025 1.792-4.698 4.533-4.698 1.312 0 2.686.236 2.686.236v2.97h-1.513c-1.49 0-1.953.931-1.953 1.887v2.265h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073Z"/></svg><span>Facebook</span></a></div></div>
 </section>
 </main>
 </body>
