@@ -18,6 +18,10 @@ body{margin:0;background:#fff;color:var(--ink);font-family:Helvetica,Arial,sans-
 .contact-label{margin:0 0 14px;color:var(--muted);font-size:10px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
 .contact-location{margin:0;font-size:clamp(22px,3vw,34px);font-weight:400;letter-spacing:-.045em;line-height:1.2}
 .contact-description{max-width:440px;margin:0;color:#55514c;font-size:15px;line-height:1.7}
+
+.facebook-cta{display:inline-flex;align-items:center;justify-content:center;gap:9px;margin-top:12px;padding:12px 18px;border-radius:999px;background:#1877f2;color:#fff;text-decoration:none;font-size:12px;font-weight:600;letter-spacing:.02em;transition:background .2s ease,transform .2s ease}
+.facebook-cta:hover{background:#1464cf;transform:translateY(-1px)}
+.facebook-cta svg{display:block;width:16px;height:16px;flex:none;fill:currentColor}
 .contact-cta{display:inline-flex;align-items:center;justify-content:center;margin-top:28px;padding:13px 20px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-size:12px;font-weight:600;letter-spacing:.04em;transition:background .2s ease,transform .2s ease}
 .contact-cta:hover{background:#28647f;transform:translateY(-1px)}
 @media(max-width:650px){.contact-page{min-height:calc(100svh - 76px);padding:68px 24px 60px}.contact-grid{grid-template-columns:1fr;gap:38px;margin-top:72px}.contact-description{font-size:14px}}
@@ -49,7 +53,7 @@ body{margin:0;background:#fff;color:var(--ink);font-family:Helvetica,Arial,sans-
 <div class="contact-email-list"><div class="contact-email-item"><a class="contact-email" href="mailto:connect@shorelinebureau.com">connect@shorelinebureau.com</a><p class="contact-email-note">Für Anfragen zu Immobiliendienstleistungen, Käufen und Beratungen.</p></div><div class="contact-email-item"><a class="contact-email" href="mailto:hurghada@shorelinebureau.com">hurghada@shorelinebureau.com</a><p class="contact-email-note">Für Nachrichten und Anfragen an die Geschäftsleitung.</p></div></div>
 <section class="contact-grid" aria-label="Kontaktinformationen">
 <div><p class="contact-label">Standort</p><p class="contact-location">Hurghada<br>Rotes Meer, Ägypten</p></div>
-<div><p class="contact-label">Anfragen</p><p class="contact-description">Bei Fragen rund um Immobilien und für ein erstes Gespräch über Ihre Pläne können Sie unsere kostenlose Online-Beratung nutzen.</p><a class="contact-cta" href="/de/consultation/">Kostenlose Online-Beratung</a></div>
+<div><p class="contact-label">Anfragen</p><p class="contact-description">Bei Fragen rund um Immobilien und für ein erstes Gespräch über Ihre Pläne können Sie unsere kostenlose Online-Beratung nutzen.</p><a class="contact-cta" href="/de/consultation/">Kostenlose Online-Beratung</a><a class="facebook-cta" href="https://www.facebook.com/shorelinebureau/" target="_blank" rel="noopener noreferrer" aria-label="Visit SHORELINE BUREAU on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.413c0-3.025 1.792-4.698 4.533-4.698 1.312 0 2.686.236 2.686.236v2.97h-1.513c-1.49 0-1.953.931-1.953 1.887v2.265h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073Z"/></svg><span>Facebook</span></a></div>
 </section>
 </main>
 </body>
